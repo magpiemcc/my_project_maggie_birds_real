@@ -1,0 +1,90 @@
+---
+title: "Bird Diversity in NYC"
+subtitle: "How trees and green infrastructure affect bird diversity across New York City"
+page-layout: full
+---
+
+::: {.hero-banner}
+# Bird Diversity in NYC
+
+**How do street trees and green infrastructure relate to bird species diversity across New York City?**
+
+Explore the project’s research questions, data sources, and interactive census-tract map.
+
+[Explore the interactive map](map.qmd){.btn .btn-primary .btn-lg}
+[Read the analysis notebook](birds_final_project.html){.btn .btn-outline-light .btn-lg}
+:::
+
+## About the project
+
+This project explores the relationship between bird diversity, street trees, and green infrastructure in New York City. Bird diversity is measured as the number of bird species observed in each census tract using eBird data. Tree and green infrastructure measures are compared with those bird-diversity observations.
+
+The analysis uses a 200-foot buffer around census tracts and focuses on areas outside major parks. Census tracts with more than 30% park area are excluded from the study.
+
+## Research questions
+
+- How are street-tree count and tree diversity related to bird diversity?
+- Which tree genera are most common in the study areas, and how might tree composition relate to bird observations?
+- How does the amount of green infrastructure relate to bird diversity?
+
+## Hypotheses
+
+**Null hypothesis:** Green infrastructure and trees do not have an effect on bird diversity in New York City.
+
+**Research hypothesis:** Green infrastructure and trees have an effect on bird diversity in New York City.
+
+These are the hypotheses stated in the project notebook. The analysis investigates associations in the available data; association alone does not establish causation.
+
+## Data sources
+
+| Dataset | What it contributes |
+|---|---|
+| [eBird](https://ebird.org/) | Bird observations used to calculate species diversity by census tract. |
+| NYC DEP Green Infrastructure | Locations of green infrastructure with a green component. Concrete-only bioswales are excluded in the project description. |
+| 2015 NYC Street Tree Census | Street-tree locations and species information used to examine tree counts and diversity. |
+
+## How the analysis is organized
+
+1. Prepare bird observation, street-tree, and green infrastructure datasets.
+2. Relate observations and infrastructure locations to census tracts using the project’s spatial approach.
+3. Summarize bird species diversity, tree counts, tree composition, and green infrastructure counts.
+4. Explore relationships between the environmental measures and bird diversity.
+5. View the census-tract results in the interactive Folium map.
+
+## Explore the project
+
+::: {.feature-grid}
+::: {.feature-card}
+### 🐦 Bird diversity
+
+Explore how the number of observed bird species varies across census tracts.
+:::
+::: {.feature-card}
+### 🌳 Street trees
+
+Examine street-tree counts and the diversity of tree species and genera.
+:::
+::: {.feature-card}
+### 🌱 Green infrastructure
+
+Compare green infrastructure counts with bird diversity in the study areas.
+:::
+:::
+
+## Interactive map
+
+The map displays census-tract information from the project, including bird diversity, tree counts, green infrastructure counts, dominant tree genus, and park-area proportion.
+
+[Open the interactive map](map.qmd)
+
+## Reproducibility
+
+The repository includes the original analysis notebook, the saved Folium map, and a `requirements.txt` file listing the Python packages used in the analysis. The notebook currently contains local file paths to the source datasets; update those paths to locations on your computer before re-running the analysis.
+
+To render the website after installing [Quarto](https://quarto.org/) and the Python requirements, run:
+
+```bash
+quarto render
+```
+
+The rendered website is written to the `docs/` folder for GitHub Pages publishing.

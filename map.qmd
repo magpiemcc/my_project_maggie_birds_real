@@ -1,0 +1,26 @@
+---
+title: "Interactive NYC Bird Diversity Map"
+subtitle: "Explore bird diversity, trees, and green infrastructure across NYC census tracts"
+page-layout: full
+---
+
+<div class="map-instructions">
+
+Use your mouse to zoom and pan around the map. Hover over census tracts to explore their environmental information. Use the layer control on the map to turn layers on or off, if available.
+
+</div>
+
+<iframe
+  src="nyc_bird_map.html"
+  class="folium-frame"
+  title="Interactive NYC Bird Diversity Map"
+  loading="eager">
+</iframe>
+
+<div class="map-external">
+
+<a href="nyc_bird_map.html" target="_blank" rel="noopener">
+Open the map in a new tab
+</a>
+
+</div>

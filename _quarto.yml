@@ -1,0 +1,48 @@
+project:
+  type: website
+  output-dir: docs
+  render:
+    - index.qmd
+    - map.qmd
+    - birds_final_project.ipynb
+
+website:
+  title: "Bird Diversity in NYC"
+  description: "How green infrastructure and trees affect bird diversity in NYC."
+  navbar:
+    background: "#244b38"
+    foreground: "#ffffff"
+    left:
+      - text: "Home"
+        href: index.qmd
+      - text: "Interactive Map"
+        href: map.qmd
+      - text: "Analysis Notebook"
+        href: birds_final_project.html
+    right:
+      - icon: github
+        href: https://github.com/magpiemcc/my_project_maggie_birds
+        aria-label: GitHub repository
+  page-footer:
+    background: "#244b38"
+    foreground: "#ffffff"
+    center: |
+      © 2026 Maggie | Bird Diversity in NYC
+
+      Data sources: eBird, NYC DEP Green Infrastructure, and the 2015 NYC Street Tree Census
+
+format:
+  html:
+    theme:
+      light: flatly
+      dark: darkly
+    css: styles.scss
+    toc: true
+    smooth-scroll: true
+    link-external-newwindow: true
+
+# The notebook contains local data paths. Do not re-run cells during website
+# rendering; its saved outputs (if present) will be used.
+execute:
+  enabled: false
+  freeze: auto

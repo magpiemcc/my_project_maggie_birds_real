@@ -1,0 +1,15 @@
+pandas
+numpy
+geopandas
+shapely
+matplotlib
+seaborn
+mapclassify
+statsmodels
+scipy
+folium
+branca
+xyzservices
+plotly
+ipython
+jupyter
