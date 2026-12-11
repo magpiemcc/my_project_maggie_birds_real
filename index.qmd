@@ -88,3 +88,8 @@ quarto render
 ```
 
 The rendered website is written to the `docs/` folder for GitHub Pages publishing.
+
+## Conclusion
+None of the analysis I ran were particularly significant meaning that I have accepted the null hypothesis. I think that the quality of the bird data greatly led to this conlcusion. It relies wholely on observations from people who have and use eBird. eBird is more regularly used in parks where bird watching more often occurs, and so a bird that lands in a park has a much greater change of being logged than a bird on the street. The only slightly signficant correlation I found was that the higher percentage of park area leads to more bird diversity (only up to 30% park as the rest of the data was removed). This matches with my interpretation of the data and that parks have higher amounts of trees and green infrastructure elements than streets. I think there is still value in looking into this research deeper to understand what modifications can be done to streets to better attract birds and other animals for healthier ecosytems and co-environments overall. 
+I thought the tree genus analysis was particularly interesting. Tree counts census districts are very different than genus diversity. It would be interesting to take this analysis further by looking at genus diversity in comparison to how populous that genus is and how populous tree count overall is.
+It would also be interesting to look at how tree diveristy has an effect on human populations. Looking at genus diversity rates, green ifnrastructure, and bird data in comparison to human health factors such as asthma rates.
