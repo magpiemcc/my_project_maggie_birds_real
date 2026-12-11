@@ -5,10 +5,6 @@ page-layout: full
 ---
 
 ::: {.hero-banner}
-# Bird Diversity in NYC
-
-**How do street trees and green infrastructure relate to bird species diversity across New York City?**
-
 Explore the project’s research questions, data sources, and interactive census-tract map.
 
 [Explore the interactive map](map.qmd){.btn .btn-primary .btn-lg}
